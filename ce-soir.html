@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choisir le repas du soir</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="semaine.html">[NOM DE L'APPLI]</a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="semaine.html">Ma semaine</a>
+    <a href="ce-soir.html" aria-current="page">Ce soir</a>
+    <a href="courses.html">Courses</a>
+  </nav>
+  <span class="header-date">Semaine du 7 au 13 décembre</span>
+</header>
+
+<main class="page">
+
+  <div class="page-intro">
+    <p class="eyebrow">Jeudi 10 décembre · Repas 4 sur 7</p>
+    <h1 class="page-title">Combien de temps as-tu ce soir ?</h1>
+    <p class="lead">Voici les repas qu'il te reste cette semaine, du plus rapide au plus long. Pas besoin de racheter quoi que ce soit : tout est déjà sur ta liste.</p>
+  </div>
+
+  <div class="chips" role="group" aria-label="Temps disponible">
+    <button type="button" class="chip chip--lg" aria-pressed="false">10 min</button>
+    <button type="button" class="chip chip--lg" aria-pressed="true">20 min</button>
+    <button type="button" class="chip chip--lg" aria-pressed="false">30 min</button>
+    <button type="button" class="chip chip--lg" aria-pressed="false">J'ai tout mon temps</button>
+  </div>
+
+  <div class="layout">
+
+    <div class="layout__main layout__main--spaced">
+
+      <section class="section" aria-labelledby="titre-rapides">
+        <div class="section-head">
+          <h2 id="titre-rapides" class="section-title">Prêts en 20 min ou moins</h2>
+          <span class="section-count">2 repas</span>
+        </div>
+
+        <div class="recipe-grid recipe-grid--lg">
+
+          <article class="recipe-card recipe-card--lg">
+            <div class="recipe-card__top">
+              <span class="recipe-card__country">États-Unis</span>
+              <span class="badge badge--froid"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>Froid</span>
+            </div>
+            <div class="recipe-card__head">
+              <h3 class="recipe-card__title"><a class="lien-recette" href="recette.html">Salade caesar simplifiée</a></h3>
+              <p class="recipe-card__desc">Poulet, salade verte, emmental et sauce yaourt</p>
+            </div>
+            <div class="time-block">
+              <div class="time-block__head">
+                <span class="time-big"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10 min</span>
+                <span class="time-price">1,83 €</span>
+              </div>
+              <!-- Largeurs calculées sur une échelle de 30 min : à générer côté serveur -->
+              <div class="time-bar" aria-hidden="true">
+                <div class="time-bar__prep" style="width: 33%"></div>
+              </div>
+              <div class="time-legend time-legend--start">
+                <span>Préparation 10 min</span>
+                <span>Sans cuisson</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn--primary btn--lg">Je cuisine ça ce soir</button>
+          </article>
+
+          <article class="recipe-card recipe-card--lg">
+            <div class="recipe-card__top">
+              <span class="recipe-card__country">Mexique</span>
+              <span class="badge badge--chaud"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.5 3 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.5 2-5.5 1 1 1.8 2 2 3.5 1-2 1.3-5 1-8z"/></svg>Chaud</span>
+            </div>
+            <div class="recipe-card__head">
+              <h3 class="recipe-card__title"><a class="lien-recette" href="recette.html">Tacos végétariens aux haricots</a></h3>
+              <p class="recipe-card__desc">Tortillas, haricots rouges, maïs, tomate et avocat</p>
+            </div>
+            <div class="time-block">
+              <div class="time-block__head">
+                <span class="time-big"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18 min</span>
+                <span class="time-price">2,08 €</span>
+              </div>
+              <div class="time-bar" aria-hidden="true">
+                <div class="time-bar__prep" style="width: 33%"></div>
+                <div class="time-bar__cook" style="width: 27%"></div>
+              </div>
+              <div class="time-legend time-legend--start">
+                <span>Préparation 10 min</span>
+                <span>Cuisson 8 min</span>
+              </div>
+            </div>
+            <button type="button" class="btn btn--primary btn--lg">Je cuisine ça ce soir</button>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section section--tight" aria-labelledby="titre-longs">
+        <h2 id="titre-longs" class="section-title section-title--sm section-title--muted">Pour un soir où tu as plus de temps</h2>
+        <div class="recipe-row">
+          <div class="recipe-row__body">
+            <a class="lien-recette recipe-row__title" href="recette.html">Pâtes aux courgettes et feta</a>
+            <span class="recipe-row__meta">Italie · chaud · 10 prép. + 12 cuisson</span>
+          </div>
+          <span class="recipe-row__time">22 min</span>
+          <span class="recipe-row__price">1,36 €</span>
+          <button type="button" class="btn btn--secondary btn--sm">Choisir quand même</button>
+        </div>
+        <div class="recipe-row">
+          <div class="recipe-row__body">
+            <a class="lien-recette recipe-row__title" href="recette.html">Tortilla espagnole</a>
+            <span class="recipe-row__meta">Espagne · chaud · 12 prép. + 18 cuisson</span>
+          </div>
+          <span class="recipe-row__time">30 min</span>
+          <span class="recipe-row__price">1,57 €</span>
+          <button type="button" class="btn btn--secondary btn--sm">Choisir quand même</button>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="layout__side card" aria-labelledby="titre-semaine">
+      <h2 id="titre-semaine" class="section-title">Cette semaine</h2>
+      <ol class="day-list">
+        <li class="day">
+          <span class="day__label">Lun. 7</span>
+          <span class="day__meal">Dahl de lentilles au curry</span>
+          <svg role="img" aria-label="Mangé" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6B47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg>
+        </li>
+        <li class="day">
+          <span class="day__label">Mar. 8</span>
+          <span class="day__meal">Bol riz et saumon</span>
+          <svg role="img" aria-label="Mangé" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6B47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg>
+        </li>
+        <li class="day">
+          <span class="day__label">Mer. 9</span>
+          <span class="day__meal">Salade grecque express</span>
+          <svg role="img" aria-label="Mangé" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F6B47" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg>
+        </li>
+        <li class="day day--today">
+          <span class="day__label">Jeu. 10</span>
+          <span class="day__meal">Ce soir : à choisir</span>
+        </li>
+        <li class="day">
+          <span class="day__label">Ven. 11</span>
+          <span class="day__meal">À décider le jour même</span>
+        </li>
+        <li class="day">
+          <span class="day__label">Sam. 12</span>
+          <span class="day__meal">À décider le jour même</span>
+        </li>
+        <li class="day">
+          <span class="day__label">Dim. 13</span>
+          <span class="day__meal">À décider le jour même</span>
+        </li>
+      </ol>
+      <dl class="summary">
+        <div><dt>Repas restants</dt><dd>4</dd></div>
+        <div><dt>Valeur restante</dt><dd class="price">6,84 €</dd></div>
+      </dl>
+    </aside>
+
+  </div>
+</main>
+
+</body>
+</html>
